@@ -90,4 +90,10 @@ return result;
 public double round(double num, byte dec) {
 return Math.round(num * Math.pow(10, dec)) / Math.pow(10, dec);
 }
+public double perimetre(double a, double b, double c) {
+    if (!isTriangle(a, b, c)) {
+        return -1; // No es un triángulo
+    }
+    return a + b + c; // Suma de los lados
+}
 }
